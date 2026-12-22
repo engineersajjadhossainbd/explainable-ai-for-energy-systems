@@ -1,0 +1,47 @@
+{
+  "data": "synthetic (known ground-truth drivers)",
+  "n_records": 6000,
+  "fault_rate": 0.1622,
+  "model_test_roc_auc": 0.7207,
+  "permutation_importance": {
+    "gearbox_temp_c": 0.101,
+    "vibration_mm_s": 0.0683,
+    "power_kw": 0.0547,
+    "current_a": 0.0262,
+    "wind_speed": 0.0026,
+    "pitch_deg": 0.0005,
+    "rotor_rpm": -0.0096,
+    "nacelle_temp_c": -0.0097
+  },
+  "true_drivers": [
+    "gearbox_temp_c",
+    "vibration_mm_s",
+    "power_kw"
+  ],
+  "top3_importance": [
+    "gearbox_temp_c",
+    "vibration_mm_s",
+    "power_kw"
+  ],
+  "local_explanation": {
+    "f_x": 0.7905,
+    "base_value": 0.1369,
+    "phi": {
+      "wind_speed": 0.0519,
+      "power_kw": 0.0019,
+      "rotor_rpm": 0.047,
+      "gearbox_temp_c": 0.2756,
+      "vibration_mm_s": 0.2862,
+      "pitch_deg": 0.0289,
+      "nacelle_temp_c": -0.0255,
+      "current_a": -0.0171
+    },
+    "efficiency_gap": 0.0047
+  },
+  "faithfulness": {
+    "deletion_auc": 0.1571,
+    "insertion_auc": 0.4288,
+    "comprehensiveness_top3": 0.3054,
+    "sufficiency_gap_top3": -0.047
+  }
+}
